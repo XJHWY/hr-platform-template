@@ -1,0 +1,48 @@
+{
+  "name": "hr-platform-template",
+  "version": "0.0.1",
+  "private": true,
+  "description": "人事平台子系统基础模板 - 含登录认证与系统管理框架,不含业务代码",
+  "scripts": {
+    "build": "pnpm vite build --mode production",
+    "build:stage": "pnpm vite build --mode staging",
+    "build:analyze": "pnpm vite build --mode analyze",
+    "dev": "pnpm vite --mode development",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit --skipLibCheck"
+  },
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "dependencies": {
+    "@tanstack/vue-query": "catalog:",
+    "@vben-core/menu-ui": "workspace:*",
+    "@vben/access": "workspace:*",
+    "@vben/common-ui": "workspace:*",
+    "@vben/constants": "workspace:*",
+    "@vben/hooks": "workspace:*",
+    "@vben/icons": "workspace:*",
+    "@vben/layouts": "workspace:*",
+    "@vben/plugins": "workspace:*",
+    "@vben/preferences": "workspace:*",
+    "@vben/request": "workspace:*",
+    "@vben/stores": "workspace:*",
+    "@vben/styles": "workspace:*",
+    "@vben/types": "workspace:*",
+    "@vben/utils": "workspace:*",
+    "@vueuse/core": "catalog:",
+    "ant-design-vue": "catalog:",
+    "crypto-js": "catalog:",
+    "dayjs": "catalog:",
+    "lodash.clonedeep": "catalog:",
+    "md5": "catalog:",
+    "pinia": "catalog:",
+    "sm-crypto": "catalog:",
+    "vue": "catalog:",
+    "vue-router": "catalog:"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "catalog:",
+    "@types/lodash.clonedeep": "catalog:"
+  }
+}

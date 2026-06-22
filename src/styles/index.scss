@@ -1,0 +1,23 @@
+:root {
+  --custom-header-height: 60px;
+}
+
+.custom-checkbox {
+  .vxe-checkbox.is--checked .vxe-checkbox--icon {
+    color: hsl(var(--primary));
+    box-shadow: none;
+  }
+
+  .vxe-checkbox.is--checked {
+    color: inherit;
+  }
+
+  .vxe-checkbox:not(.is--disabled) > input:focus + .vxe-checkbox--icon {
+    color: hsl(var(--primary));
+    box-shadow: none;
+  }
+
+  .vxe-checkbox:not(.is--disabled):hover .vxe-checkbox--icon {
+    color: hsl(var(--primary));
+  }
+}
